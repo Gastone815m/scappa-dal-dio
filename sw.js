@@ -1,4 +1,4 @@
-// versione a41d03d57e: il gioco si apre subito dalla copia sul dispositivo; gli aggiornamenti li scarica la schermata di caricamento
+// versione 2294f5466d: il gioco si apre subito dalla copia sul dispositivo; gli aggiornamenti li scarica la schermata di caricamento
 const C='scappa-dio-app',F=['./index.html','./app.webmanifest','./icona-192.png','./icona-512.png','./icona-tonda.png','./icona-ipad.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
